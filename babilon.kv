@@ -1,0 +1,15 @@
+<BabilonUI>:
+    orientation: "vertical"
+
+    TextInput:
+        id: chat
+        readonly: True
+        multiline: True
+
+    TextInput:
+        id: user_input
+        multiline: False
+
+    Button:
+        text: "SEND"
+        on_press: root.send_message()
