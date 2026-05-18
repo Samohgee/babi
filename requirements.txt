@@ -1,0 +1,7 @@
+flask
+groq
+python-binance
+requests
+python-whois
+PyPDF2
+gunicorn
